@@ -1,7 +1,7 @@
 {
  "id": "knp",
  "name": "Kanpur",
- "version": "202612021711",
+ "version": "202612030045",
  "tiles": 1264,
  "mb": 25.9,
  "attribution": "© OpenStreetMap contributors (ODbL)",
@@ -10,64 +10,64 @@
    "name": "tiles_000.json.gz",
    "kind": "tiles",
    "key": "tiles",
-   "size": 728708,
-   "h": "4516ab12f071"
+   "size": 727609,
+   "h": "589ea558c638"
   },
   {
    "name": "tiles_001.json.gz",
    "kind": "tiles",
    "key": "tiles",
-   "size": 740800,
-   "h": "3c1f98916740"
+   "size": 739806,
+   "h": "9dd48a0aedfc"
   },
   {
    "name": "tiles_002.json.gz",
    "kind": "tiles",
    "key": "tiles",
-   "size": 729576,
-   "h": "dae7647c559c"
+   "size": 729174,
+   "h": "dd397d4df2bd"
   },
   {
    "name": "tiles_003.json.gz",
    "kind": "tiles",
    "key": "tiles",
-   "size": 736822,
-   "h": "fbc75588e803"
+   "size": 735875,
+   "h": "3c3ac6b99603"
   },
   {
    "name": "tiles_004.json.gz",
    "kind": "tiles",
    "key": "tiles",
-   "size": 726432,
-   "h": "8b047a2803d0"
+   "size": 725151,
+   "h": "07cf7aa99c83"
   },
   {
    "name": "tiles_005.json.gz",
    "kind": "tiles",
    "key": "tiles",
-   "size": 752776,
-   "h": "5a9ee86ec642"
+   "size": 751676,
+   "h": "d3517863b3bc"
   },
   {
    "name": "tiles_006.json.gz",
    "kind": "tiles",
    "key": "tiles",
-   "size": 765433,
-   "h": "b4e81ccfcba1"
+   "size": 764801,
+   "h": "b25dc834e2a3"
   },
   {
    "name": "tiles_007.json.gz",
    "kind": "tiles",
    "key": "tiles",
-   "size": 764510,
-   "h": "84c521e1c039"
+   "size": 764026,
+   "h": "6e6b7aa92201"
   },
   {
    "name": "tiles_008.json.gz",
    "kind": "tiles",
    "key": "tiles",
-   "size": 454619,
-   "h": "d4eb5eece270"
+   "size": 454319,
+   "h": "a538c3fdbeba"
   },
   {
    "name": "index.json.gz",
@@ -213,8 +213,8 @@
    "name": "fix.json.gz",
    "kind": "data",
    "key": "fix",
-   "size": 821,
-   "h": "6b51c97d447c"
+   "size": 993,
+   "h": "d055604b46fd"
   }
  ]
 }
