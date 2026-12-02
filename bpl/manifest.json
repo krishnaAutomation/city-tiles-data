@@ -1,0 +1,94 @@
+{
+ "id": "bpl",
+ "name": "Bhopal",
+ "version": "202612020336",
+ "tiles": 827,
+ "mb": 7.1,
+ "attribution": "© OpenStreetMap contributors (ODbL)",
+ "files": [
+  {
+   "name": "tiles_000.json.gz",
+   "kind": "tiles",
+   "key": "tiles",
+   "size": 732414
+  },
+  {
+   "name": "tiles_001.json.gz",
+   "kind": "tiles",
+   "key": "tiles",
+   "size": 748343
+  },
+  {
+   "name": "tiles_002.json.gz",
+   "kind": "tiles",
+   "key": "tiles",
+   "size": 743313
+  },
+  {
+   "name": "tiles_003.json.gz",
+   "kind": "tiles",
+   "key": "tiles",
+   "size": 732793
+  },
+  {
+   "name": "tiles_004.json.gz",
+   "kind": "tiles",
+   "key": "tiles",
+   "size": 768320
+  },
+  {
+   "name": "tiles_005.json.gz",
+   "kind": "tiles",
+   "key": "tiles",
+   "size": 745264
+  },
+  {
+   "name": "tiles_006.json.gz",
+   "kind": "tiles",
+   "key": "tiles",
+   "size": 757451
+  },
+  {
+   "name": "tiles_007.json.gz",
+   "kind": "tiles",
+   "key": "tiles",
+   "size": 737915
+  },
+  {
+   "name": "tiles_008.json.gz",
+   "kind": "tiles",
+   "key": "tiles",
+   "size": 744405
+  },
+  {
+   "name": "tiles_009.json.gz",
+   "kind": "tiles",
+   "key": "tiles",
+   "size": 326982
+  },
+  {
+   "name": "index.json.gz",
+   "kind": "data",
+   "key": "index",
+   "size": 5985
+  },
+  {
+   "name": "nav.json.gz",
+   "kind": "data",
+   "key": "nav",
+   "size": 80481
+  },
+  {
+   "name": "places.json.gz",
+   "kind": "data",
+   "key": "places",
+   "size": 1162
+  },
+  {
+   "name": "geo.json.gz",
+   "kind": "data",
+   "key": "geo",
+   "size": 11680
+  }
+ ]
+}
