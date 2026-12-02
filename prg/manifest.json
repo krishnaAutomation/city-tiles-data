@@ -1,82 +1,199 @@
 {
  "id": "prg",
  "name": "Prayagraj (Allahabad)",
- "version": "202612020258",
+ "version": "202612021359",
  "tiles": 936,
- "mb": 5.8,
+ "mb": 24.9,
  "attribution": "© OpenStreetMap contributors (ODbL)",
  "files": [
   {
    "name": "tiles_000.json.gz",
    "kind": "tiles",
    "key": "tiles",
-   "size": 710019
+   "size": 710019,
+   "h": "1c350cfc0cf4"
   },
   {
    "name": "tiles_001.json.gz",
    "kind": "tiles",
    "key": "tiles",
-   "size": 749652
+   "size": 749652,
+   "h": "31c921b781a9"
   },
   {
    "name": "tiles_002.json.gz",
    "kind": "tiles",
    "key": "tiles",
-   "size": 749363
+   "size": 749363,
+   "h": "7037676db985"
   },
   {
    "name": "tiles_003.json.gz",
    "kind": "tiles",
    "key": "tiles",
-   "size": 720532
+   "size": 720532,
+   "h": "ec6959805cba"
   },
   {
    "name": "tiles_004.json.gz",
    "kind": "tiles",
    "key": "tiles",
-   "size": 749623
+   "size": 749623,
+   "h": "6fc8301f05e1"
   },
   {
    "name": "tiles_005.json.gz",
    "kind": "tiles",
    "key": "tiles",
-   "size": 750788
+   "size": 750788,
+   "h": "107561b78b30"
   },
   {
    "name": "tiles_006.json.gz",
    "kind": "tiles",
    "key": "tiles",
-   "size": 751673
+   "size": 751673,
+   "h": "3c170138a67d"
   },
   {
    "name": "tiles_007.json.gz",
    "kind": "tiles",
    "key": "tiles",
-   "size": 513712
+   "size": 513712,
+   "h": "a717894e56e9"
   },
   {
    "name": "index.json.gz",
    "kind": "data",
    "key": "index",
-   "size": 6077
+   "size": 6077,
+   "h": "c3a402615709"
   },
   {
    "name": "nav.json.gz",
    "kind": "data",
    "key": "nav",
-   "size": 74216
+   "size": 74216,
+   "h": "e253638a032c"
   },
   {
    "name": "places.json.gz",
    "kind": "data",
    "key": "places",
-   "size": 950
+   "size": 950,
+   "h": "cd832f7eb380"
   },
   {
    "name": "geo.json.gz",
    "kind": "data",
    "key": "geo",
-   "size": 13736
+   "size": 13736,
+   "h": "94211500e930"
+  },
+  {
+   "name": "voice.json.gz",
+   "kind": "voice",
+   "key": "voice",
+   "size": 56485,
+   "h": "a8f99af89524"
+  },
+  {
+   "name": "voice_000.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1398988,
+   "h": "11d592c79b63"
+  },
+  {
+   "name": "voice_001.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1387296,
+   "h": "01423ad27595"
+  },
+  {
+   "name": "voice_002.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1356073,
+   "h": "12eb36239d44"
+  },
+  {
+   "name": "voice_003.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1361421,
+   "h": "924e3f6e415c"
+  },
+  {
+   "name": "voice_004.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1373333,
+   "h": "85d04572085e"
+  },
+  {
+   "name": "voice_005.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1389563,
+   "h": "cd2d0b5e8c17"
+  },
+  {
+   "name": "voice_006.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1395709,
+   "h": "382144a116d6"
+  },
+  {
+   "name": "voice_007.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1244241,
+   "h": "86f03475ddda"
+  },
+  {
+   "name": "voice_008.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1391342,
+   "h": "8332a29a4e57"
+  },
+  {
+   "name": "voice_009.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1402586,
+   "h": "e2315df89cc0"
+  },
+  {
+   "name": "voice_010.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1380655,
+   "h": "000417216443"
+  },
+  {
+   "name": "voice_011.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1382063,
+   "h": "300e00846c2a"
+  },
+  {
+   "name": "voice_012.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1388778,
+   "h": "8f2553c9f02d"
+  },
+  {
+   "name": "voice_013.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1169961,
+   "h": "7511de5abd61"
   }
  ]
 }
