@@ -1,7 +1,7 @@
 {
  "id": "jbp",
  "name": "Jabalpur",
- "version": "202612021711",
+ "version": "202612030045",
  "tiles": 1247,
  "mb": 22.6,
  "attribution": "© OpenStreetMap contributors (ODbL)",
@@ -10,36 +10,36 @@
    "name": "tiles_000.json.gz",
    "kind": "tiles",
    "key": "tiles",
-   "size": 766109,
-   "h": "6a5231b739b9"
+   "size": 763820,
+   "h": "d40201c1a9cf"
   },
   {
    "name": "tiles_001.json.gz",
    "kind": "tiles",
    "key": "tiles",
-   "size": 732782,
-   "h": "135db70d457e"
+   "size": 730810,
+   "h": "3a24f392d3d0"
   },
   {
    "name": "tiles_002.json.gz",
    "kind": "tiles",
    "key": "tiles",
-   "size": 756354,
-   "h": "278b7341077a"
+   "size": 752850,
+   "h": "daeb9cb56c24"
   },
   {
    "name": "tiles_003.json.gz",
    "kind": "tiles",
    "key": "tiles",
-   "size": 760805,
-   "h": "d5c36f108e9f"
+   "size": 758458,
+   "h": "893fae2abeab"
   },
   {
    "name": "tiles_004.json.gz",
    "kind": "tiles",
    "key": "tiles",
-   "size": 236213,
-   "h": "c4792ec4694a"
+   "size": 234966,
+   "h": "cb7a2d0311f1"
   },
   {
    "name": "index.json.gz",
@@ -185,8 +185,8 @@
    "name": "fix.json.gz",
    "kind": "data",
    "key": "fix",
-   "size": 661,
-   "h": "cee55be6fc78"
+   "size": 545,
+   "h": "d1a0006273d9"
   }
  ]
 }
