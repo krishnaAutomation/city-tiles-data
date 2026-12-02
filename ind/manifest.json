@@ -1,7 +1,7 @@
 {
  "id": "ind",
  "name": "Indore",
- "version": "202612030045",
+ "version": "202612030156",
  "tiles": 846,
  "mb": 27.9,
  "attribution": "© OpenStreetMap contributors (ODbL)",
@@ -108,8 +108,8 @@
    "name": "places.json.gz",
    "kind": "data",
    "key": "places",
-   "size": 555,
-   "h": "0c61b429ac85"
+   "size": 1967,
+   "h": "db614f2808d6"
   },
   {
    "name": "geo.json.gz",
