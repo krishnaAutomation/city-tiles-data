@@ -1,0 +1,15 @@
+{
+  "v": 1,
+  "show": {
+    "blr": true,
+    "jbp": true,
+    "knp": true,
+    "prg": true,
+    "ind": true,
+    "bpl": true,
+    "ptn": true,
+    "leh": false,
+    "mumbai": false,
+    "ooty": false
+  }
+}
