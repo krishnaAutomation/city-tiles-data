@@ -1,7 +1,7 @@
 {
  "id": "ind",
  "name": "Indore",
- "version": "202612021711",
+ "version": "202612030045",
  "tiles": 846,
  "mb": 27.9,
  "attribution": "© OpenStreetMap contributors (ODbL)",
@@ -10,85 +10,85 @@
    "name": "tiles_000.json.gz",
    "kind": "tiles",
    "key": "tiles",
-   "size": 763284,
-   "h": "73174e120a34"
+   "size": 761566,
+   "h": "1933c65fe768"
   },
   {
    "name": "tiles_001.json.gz",
    "kind": "tiles",
    "key": "tiles",
-   "size": 723701,
-   "h": "86519435168e"
+   "size": 722844,
+   "h": "cb00064dbd6b"
   },
   {
    "name": "tiles_002.json.gz",
    "kind": "tiles",
    "key": "tiles",
-   "size": 702460,
-   "h": "c9fb6764be72"
+   "size": 702118,
+   "h": "171ab9ccc46b"
   },
   {
    "name": "tiles_003.json.gz",
    "kind": "tiles",
    "key": "tiles",
-   "size": 736574,
-   "h": "e5ee1ad5be58"
+   "size": 735951,
+   "h": "483ae3036e5f"
   },
   {
    "name": "tiles_004.json.gz",
    "kind": "tiles",
    "key": "tiles",
-   "size": 720455,
-   "h": "421faf7c8225"
+   "size": 719263,
+   "h": "221a38bd1e86"
   },
   {
    "name": "tiles_005.json.gz",
    "kind": "tiles",
    "key": "tiles",
-   "size": 731252,
-   "h": "3dd9028b7a98"
+   "size": 730577,
+   "h": "4144cfe50f8f"
   },
   {
    "name": "tiles_006.json.gz",
    "kind": "tiles",
    "key": "tiles",
-   "size": 742759,
-   "h": "4fe01a515908"
+   "size": 740648,
+   "h": "a8eadaf9c299"
   },
   {
    "name": "tiles_007.json.gz",
    "kind": "tiles",
    "key": "tiles",
-   "size": 752643,
-   "h": "151ceed0a75c"
+   "size": 751569,
+   "h": "b310c5818971"
   },
   {
    "name": "tiles_008.json.gz",
    "kind": "tiles",
    "key": "tiles",
-   "size": 745943,
-   "h": "bb4a4e70d9ee"
+   "size": 745133,
+   "h": "46567e81be5f"
   },
   {
    "name": "tiles_009.json.gz",
    "kind": "tiles",
    "key": "tiles",
-   "size": 741857,
-   "h": "7ce9b3a88b4f"
+   "size": 741040,
+   "h": "8d8cf4f0bb5b"
   },
   {
    "name": "tiles_010.json.gz",
    "kind": "tiles",
    "key": "tiles",
-   "size": 720901,
-   "h": "23550f398f1f"
+   "size": 720715,
+   "h": "3e6abd8db48b"
   },
   {
    "name": "tiles_011.json.gz",
    "kind": "tiles",
    "key": "tiles",
-   "size": 548144,
-   "h": "6aacd753dded"
+   "size": 547563,
+   "h": "97f935f88016"
   },
   {
    "name": "index.json.gz",
@@ -234,8 +234,8 @@
    "name": "fix.json.gz",
    "kind": "data",
    "key": "fix",
-   "size": 1019,
-   "h": "58394c452650"
+   "size": 703,
+   "h": "8e328f51f4ff"
   }
  ]
 }
