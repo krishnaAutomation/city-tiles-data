@@ -1,124 +1,185 @@
 {
  "id": "jbp",
  "name": "Jabalpur",
- "version": "202612021149",
+ "version": "202612021359",
  "tiles": 1247,
- "mb": 15.2,
+ "mb": 22.6,
  "attribution": "© OpenStreetMap contributors (ODbL)",
  "files": [
   {
    "name": "tiles_000.json.gz",
    "kind": "tiles",
    "key": "tiles",
-   "size": 766109
+   "size": 766109,
+   "h": "6a5231b739b9"
   },
   {
    "name": "tiles_001.json.gz",
    "kind": "tiles",
    "key": "tiles",
-   "size": 732782
+   "size": 732782,
+   "h": "135db70d457e"
   },
   {
    "name": "tiles_002.json.gz",
    "kind": "tiles",
    "key": "tiles",
-   "size": 756354
+   "size": 756354,
+   "h": "278b7341077a"
   },
   {
    "name": "tiles_003.json.gz",
    "kind": "tiles",
    "key": "tiles",
-   "size": 760805
+   "size": 760805,
+   "h": "d5c36f108e9f"
   },
   {
    "name": "tiles_004.json.gz",
    "kind": "tiles",
    "key": "tiles",
-   "size": 236213
+   "size": 236213,
+   "h": "c4792ec4694a"
   },
   {
    "name": "index.json.gz",
    "kind": "data",
    "key": "index",
-   "size": 6717
+   "size": 6717,
+   "h": "bb0663a4b4ac"
   },
   {
    "name": "nav.json.gz",
    "kind": "data",
    "key": "nav",
-   "size": 64197
+   "size": 64197,
+   "h": "fb99e58c0bd9"
   },
   {
    "name": "places.json.gz",
    "kind": "data",
    "key": "places",
-   "size": 1272
+   "size": 1272,
+   "h": "80615520e752"
   },
   {
    "name": "geo.json.gz",
    "kind": "data",
    "key": "geo",
-   "size": 22501
+   "size": 22501,
+   "h": "90d672b3ccef"
   },
   {
    "name": "voice.json.gz",
    "kind": "voice",
    "key": "voice",
-   "size": 36527
+   "size": 57626,
+   "h": "1cd823010440"
   },
   {
    "name": "voice_000.json.gz",
    "kind": "clips",
    "key": "voices",
-   "size": 1392000
+   "size": 1375690,
+   "h": "feac1eedeb11"
   },
   {
    "name": "voice_001.json.gz",
    "kind": "clips",
    "key": "voices",
-   "size": 1366598
+   "size": 1391799,
+   "h": "a135cde45c30"
   },
   {
    "name": "voice_002.json.gz",
    "kind": "clips",
    "key": "voices",
-   "size": 1391392
+   "size": 1380190,
+   "h": "b1fb9a66996a"
   },
   {
    "name": "voice_003.json.gz",
    "kind": "clips",
    "key": "voices",
-   "size": 1379043
+   "size": 1391254,
+   "h": "8022be9beffe"
   },
   {
    "name": "voice_004.json.gz",
    "kind": "clips",
    "key": "voices",
-   "size": 1378327
+   "size": 1398267,
+   "h": "87be4e5ab7c3"
   },
   {
    "name": "voice_005.json.gz",
    "kind": "clips",
    "key": "voices",
-   "size": 1396938
+   "size": 1389833,
+   "h": "f3a70e160e5e"
   },
   {
    "name": "voice_006.json.gz",
    "kind": "clips",
    "key": "voices",
-   "size": 1234203
+   "size": 1228654,
+   "h": "750027bcd83f"
   },
   {
    "name": "voice_007.json.gz",
    "kind": "clips",
    "key": "voices",
-   "size": 1386851
+   "size": 1394893,
+   "h": "ecc5283bc450"
   },
   {
    "name": "voice_008.json.gz",
    "kind": "clips",
    "key": "voices",
-   "size": 884248
+   "size": 1375254,
+   "h": "f6d80d44265d"
+  },
+  {
+   "name": "voice_009.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1395631,
+   "h": "f1f32064d0f3"
+  },
+  {
+   "name": "voice_010.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1373987,
+   "h": "369f0036a1af"
+  },
+  {
+   "name": "voice_011.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1221711,
+   "h": "5b43e3b1194a"
+  },
+  {
+   "name": "voice_012.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1386053,
+   "h": "69fb32b36dcc"
+  },
+  {
+   "name": "voice_013.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1383303,
+   "h": "1997cfdf1200"
+  },
+  {
+   "name": "voice_014.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 141359,
+   "h": "964ea38a6b4b"
   }
  ]
 }
