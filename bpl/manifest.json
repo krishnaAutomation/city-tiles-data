@@ -1,7 +1,7 @@
 {
  "id": "bpl",
  "name": "Bhopal",
- "version": "202612021711",
+ "version": "202612030045",
  "tiles": 827,
  "mb": 26.4,
  "attribution": "© OpenStreetMap contributors (ODbL)",
@@ -10,71 +10,71 @@
    "name": "tiles_000.json.gz",
    "kind": "tiles",
    "key": "tiles",
-   "size": 732414,
-   "h": "afb7f730ea7f"
+   "size": 731519,
+   "h": "f7db235e8777"
   },
   {
    "name": "tiles_001.json.gz",
    "kind": "tiles",
    "key": "tiles",
-   "size": 748343,
-   "h": "a87ab45c6ad7"
+   "size": 747678,
+   "h": "9646f3d808b2"
   },
   {
    "name": "tiles_002.json.gz",
    "kind": "tiles",
    "key": "tiles",
-   "size": 743313,
-   "h": "d7fff7f1f5a0"
+   "size": 742828,
+   "h": "0af8ec608cc9"
   },
   {
    "name": "tiles_003.json.gz",
    "kind": "tiles",
    "key": "tiles",
-   "size": 732793,
-   "h": "3dac48f6326a"
+   "size": 732083,
+   "h": "545edc6702bd"
   },
   {
    "name": "tiles_004.json.gz",
    "kind": "tiles",
    "key": "tiles",
-   "size": 768320,
-   "h": "9e1359406541"
+   "size": 766981,
+   "h": "efb2f3c066f0"
   },
   {
    "name": "tiles_005.json.gz",
    "kind": "tiles",
    "key": "tiles",
-   "size": 745264,
-   "h": "50a494457342"
+   "size": 744595,
+   "h": "d0951bd00943"
   },
   {
    "name": "tiles_006.json.gz",
    "kind": "tiles",
    "key": "tiles",
-   "size": 757451,
-   "h": "a3e0bf2aa0c6"
+   "size": 756446,
+   "h": "ef5edd393b7a"
   },
   {
    "name": "tiles_007.json.gz",
    "kind": "tiles",
    "key": "tiles",
-   "size": 737915,
-   "h": "2eea4c8a5875"
+   "size": 736912,
+   "h": "ee0f0fe350aa"
   },
   {
    "name": "tiles_008.json.gz",
    "kind": "tiles",
    "key": "tiles",
-   "size": 744405,
-   "h": "380ab64e33be"
+   "size": 743184,
+   "h": "9ec55a63e294"
   },
   {
    "name": "tiles_009.json.gz",
    "kind": "tiles",
    "key": "tiles",
-   "size": 326982,
-   "h": "ed331ae2cae4"
+   "size": 326709,
+   "h": "8fab0e504867"
   },
   {
    "name": "index.json.gz",
@@ -220,8 +220,8 @@
    "name": "fix.json.gz",
    "kind": "data",
    "key": "fix",
-   "size": 547,
-   "h": "6d7a51c4839a"
+   "size": 410,
+   "h": "ab3d3ecd1301"
   }
  ]
 }
