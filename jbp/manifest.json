@@ -1,7 +1,7 @@
 {
  "id": "jbp",
  "name": "Jabalpur",
- "version": "202612030045",
+ "version": "202612030156",
  "tiles": 1247,
  "mb": 22.6,
  "attribution": "© OpenStreetMap contributors (ODbL)",
@@ -59,8 +59,8 @@
    "name": "places.json.gz",
    "kind": "data",
    "key": "places",
-   "size": 1272,
-   "h": "80615520e752"
+   "size": 1613,
+   "h": "46a53bc65c80"
   },
   {
    "name": "geo.json.gz",
