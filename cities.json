@@ -2,7 +2,7 @@
   "v": 1,
   "cities": [
     {"id": "jbp", "name": "Jabalpur", "hi": "जबलपुर", "status": "available", "ver": "202612030156"},
-    {"id": "knp", "name": "Kanpur", "hi": "कानपुर", "status": "available", "ver": "202612030156"},
+    {"id": "knp", "name": "Kanpur", "hi": "कानपुर", "status": "available", "ver": "202612030331"},
     {"id": "prg", "name": "Prayagraj (Allahabad)", "hi": "प्रयागराज", "status": "available", "ver": "202612030156"},
     {"id": "ind", "name": "Indore", "hi": "इंदौर", "status": "available", "ver": "202612030156"},
     {"id": "bpl", "name": "Bhopal", "hi": "भोपाल", "status": "available", "ver": "202612030156"},
