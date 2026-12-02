@@ -1,11 +1,11 @@
 {
   "v": 1,
   "cities": [
-    {"id": "jbp", "name": "Jabalpur", "hi": "जबलपुर", "status": "available", "ver": "202612021359"},
-    {"id": "knp", "name": "Kanpur", "hi": "कानपुर", "status": "available", "ver": "202612021358"},
-    {"id": "prg", "name": "Prayagraj (Allahabad)", "hi": "प्रयागराज", "status": "available", "ver": "202612021359"},
-    {"id": "ind", "name": "Indore", "hi": "इंदौर", "status": "available", "ver": "202612021400"},
-    {"id": "bpl", "name": "Bhopal", "hi": "भोपाल", "status": "available", "ver": "202612021400"},
+    {"id": "jbp", "name": "Jabalpur", "hi": "जबलपुर", "status": "available", "ver": "202612021711"},
+    {"id": "knp", "name": "Kanpur", "hi": "कानपुर", "status": "available", "ver": "202612021711"},
+    {"id": "prg", "name": "Prayagraj (Allahabad)", "hi": "प्रयागराज", "status": "available", "ver": "202612021711"},
+    {"id": "ind", "name": "Indore", "hi": "इंदौर", "status": "available", "ver": "202612021711"},
+    {"id": "bpl", "name": "Bhopal", "hi": "भोपाल", "status": "available", "ver": "202612021711"},
     {"id": "ptn", "name": "Patna", "hi": "पटना", "status": "soon", "note": "coming soon"}
   ]
 }
