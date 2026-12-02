@@ -1,0 +1,106 @@
+{
+ "id": "ind",
+ "name": "Indore",
+ "version": "202612020333",
+ "tiles": 846,
+ "mb": 8.7,
+ "attribution": "© OpenStreetMap contributors (ODbL)",
+ "files": [
+  {
+   "name": "tiles_000.json.gz",
+   "kind": "tiles",
+   "key": "tiles",
+   "size": 763284
+  },
+  {
+   "name": "tiles_001.json.gz",
+   "kind": "tiles",
+   "key": "tiles",
+   "size": 723701
+  },
+  {
+   "name": "tiles_002.json.gz",
+   "kind": "tiles",
+   "key": "tiles",
+   "size": 702460
+  },
+  {
+   "name": "tiles_003.json.gz",
+   "kind": "tiles",
+   "key": "tiles",
+   "size": 736574
+  },
+  {
+   "name": "tiles_004.json.gz",
+   "kind": "tiles",
+   "key": "tiles",
+   "size": 720455
+  },
+  {
+   "name": "tiles_005.json.gz",
+   "kind": "tiles",
+   "key": "tiles",
+   "size": 731252
+  },
+  {
+   "name": "tiles_006.json.gz",
+   "kind": "tiles",
+   "key": "tiles",
+   "size": 742759
+  },
+  {
+   "name": "tiles_007.json.gz",
+   "kind": "tiles",
+   "key": "tiles",
+   "size": 752643
+  },
+  {
+   "name": "tiles_008.json.gz",
+   "kind": "tiles",
+   "key": "tiles",
+   "size": 745943
+  },
+  {
+   "name": "tiles_009.json.gz",
+   "kind": "tiles",
+   "key": "tiles",
+   "size": 741857
+  },
+  {
+   "name": "tiles_010.json.gz",
+   "kind": "tiles",
+   "key": "tiles",
+   "size": 720901
+  },
+  {
+   "name": "tiles_011.json.gz",
+   "kind": "tiles",
+   "key": "tiles",
+   "size": 548144
+  },
+  {
+   "name": "index.json.gz",
+   "kind": "data",
+   "key": "index",
+   "size": 5892
+  },
+  {
+   "name": "nav.json.gz",
+   "kind": "data",
+   "key": "nav",
+   "size": 96064
+  },
+  {
+   "name": "places.json.gz",
+   "kind": "data",
+   "key": "places",
+   "size": 555
+  },
+  {
+   "name": "geo.json.gz",
+   "kind": "data",
+   "key": "geo",
+   "size": 8140
+  }
+ ]
+}
