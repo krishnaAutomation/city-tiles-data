@@ -1,7 +1,7 @@
 {
  "id": "prg",
  "name": "Prayagraj (Allahabad)",
- "version": "202612021711",
+ "version": "202612030045",
  "tiles": 936,
  "mb": 24.9,
  "attribution": "© OpenStreetMap contributors (ODbL)",
@@ -10,22 +10,22 @@
    "name": "tiles_000.json.gz",
    "kind": "tiles",
    "key": "tiles",
-   "size": 710019,
-   "h": "1c350cfc0cf4"
+   "size": 709868,
+   "h": "342fb9e0a67b"
   },
   {
    "name": "tiles_001.json.gz",
    "kind": "tiles",
    "key": "tiles",
-   "size": 749652,
-   "h": "31c921b781a9"
+   "size": 749469,
+   "h": "0ccf606b9629"
   },
   {
    "name": "tiles_002.json.gz",
    "kind": "tiles",
    "key": "tiles",
-   "size": 749363,
-   "h": "7037676db985"
+   "size": 749267,
+   "h": "a7a60814d247"
   },
   {
    "name": "tiles_003.json.gz",
@@ -38,29 +38,29 @@
    "name": "tiles_004.json.gz",
    "kind": "tiles",
    "key": "tiles",
-   "size": 749623,
-   "h": "6fc8301f05e1"
+   "size": 748755,
+   "h": "6cecebc47a77"
   },
   {
    "name": "tiles_005.json.gz",
    "kind": "tiles",
    "key": "tiles",
-   "size": 750788,
-   "h": "107561b78b30"
+   "size": 750118,
+   "h": "dd440f050fe8"
   },
   {
    "name": "tiles_006.json.gz",
    "kind": "tiles",
    "key": "tiles",
-   "size": 751673,
-   "h": "3c170138a67d"
+   "size": 750981,
+   "h": "cf8cee250818"
   },
   {
    "name": "tiles_007.json.gz",
    "kind": "tiles",
    "key": "tiles",
-   "size": 513712,
-   "h": "a717894e56e9"
+   "size": 512352,
+   "h": "3cd08d8b9aee"
   },
   {
    "name": "index.json.gz",
@@ -199,8 +199,8 @@
    "name": "fix.json.gz",
    "kind": "data",
    "key": "fix",
-   "size": 570,
-   "h": "7bba02c265e2"
+   "size": 587,
+   "h": "5d75aa68b773"
   }
  ]
 }
