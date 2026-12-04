@@ -1,9 +1,9 @@
 {
  "id": "knp",
  "name": "Kanpur",
- "version": "202612042037",
+ "version": "202612050001",
  "tiles": 1264,
- "mb": 39.0,
+ "mb": 40.3,
  "attribution": "© OpenStreetMap contributors (ODbL)",
  "files": [
   {
@@ -108,8 +108,8 @@
    "name": "voice.json.gz",
    "kind": "voice",
    "key": "voice",
-   "size": 97456,
-   "h": "147c0a80ccd2"
+   "size": 101168,
+   "h": "60d1c7f43dd2"
   },
   {
    "name": "voice_000.json.gz",
@@ -292,6 +292,13 @@
    "key": "voices",
    "size": 1220046,
    "h": "b50b60f5b4ce"
+  },
+  {
+   "name": "voice_026.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1304683,
+   "h": "48c894e87923"
   }
  ]
 }
