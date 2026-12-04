@@ -1,7 +1,7 @@
 {
  "id": "ind",
  "name": "Indore",
- "version": "202612041713",
+ "version": "202612042037",
  "tiles": 846,
  "mb": 35.2,
  "attribution": "© OpenStreetMap contributors (ODbL)",
@@ -122,8 +122,8 @@
    "name": "fix.json.gz",
    "kind": "data",
    "key": "fix",
-   "size": 703,
-   "h": "8e328f51f4ff"
+   "size": 803,
+   "h": "a6a089de55e6"
   },
   {
    "name": "voice.json.gz",
