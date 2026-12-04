@@ -1,9 +1,9 @@
 {
  "id": "bpl",
  "name": "Bhopal",
- "version": "202612030156",
+ "version": "202612041421",
  "tiles": 827,
- "mb": 26.4,
+ "mb": 30.8,
  "attribution": "© OpenStreetMap contributors (ODbL)",
  "files": [
   {
@@ -105,11 +105,18 @@
    "h": "17a49bde51e5"
   },
   {
+   "name": "fix.json.gz",
+   "kind": "data",
+   "key": "fix",
+   "size": 410,
+   "h": "ab3d3ecd1301"
+  },
+  {
    "name": "voice.json.gz",
    "kind": "voice",
    "key": "voice",
-   "size": 55379,
-   "h": "d45cec6541ba"
+   "size": 68611,
+   "h": "33f401bca886"
   },
   {
    "name": "voice_000.json.gz",
@@ -217,11 +224,32 @@
    "h": "a5fdf9910698"
   },
   {
-   "name": "fix.json.gz",
-   "kind": "data",
-   "key": "fix",
-   "size": 410,
-   "h": "ab3d3ecd1301"
+   "name": "voice_015.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1386823,
+   "h": "44eaec084ea3"
+  },
+  {
+   "name": "voice_016.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1123813,
+   "h": "52a47c18d2df"
+  },
+  {
+   "name": "voice_017.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1381887,
+   "h": "5712f773d405"
+  },
+  {
+   "name": "voice_018.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 519043,
+   "h": "c454df1e0880"
   }
  ]
 }

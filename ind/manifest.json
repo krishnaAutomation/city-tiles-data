@@ -1,9 +1,9 @@
 {
  "id": "ind",
  "name": "Indore",
- "version": "202612030156",
+ "version": "202612041421",
  "tiles": 846,
- "mb": 27.9,
+ "mb": 32.5,
  "attribution": "© OpenStreetMap contributors (ODbL)",
  "files": [
   {
@@ -119,11 +119,18 @@
    "h": "f21fb5764d0b"
   },
   {
+   "name": "fix.json.gz",
+   "kind": "data",
+   "key": "fix",
+   "size": 703,
+   "h": "8e328f51f4ff"
+  },
+  {
    "name": "voice.json.gz",
    "kind": "voice",
    "key": "voice",
-   "size": 55146,
-   "h": "7f100810ca1f"
+   "size": 68331,
+   "h": "33d91d69c7dc"
   },
   {
    "name": "voice_000.json.gz",
@@ -231,11 +238,32 @@
    "h": "68952a4be833"
   },
   {
-   "name": "fix.json.gz",
-   "kind": "data",
-   "key": "fix",
-   "size": 703,
-   "h": "8e328f51f4ff"
+   "name": "voice_015.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1372113,
+   "h": "0a2a10b454ea"
+  },
+  {
+   "name": "voice_016.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1390171,
+   "h": "5d851761c2ca"
+  },
+  {
+   "name": "voice_017.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1384618,
+   "h": "5862a420cd3a"
+  },
+  {
+   "name": "voice_018.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 440737,
+   "h": "6cc92b0ee864"
   }
  ]
 }

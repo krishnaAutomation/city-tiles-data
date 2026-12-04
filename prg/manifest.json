@@ -1,9 +1,9 @@
 {
  "id": "prg",
  "name": "Prayagraj (Allahabad)",
- "version": "202612030156",
+ "version": "202612041421",
  "tiles": 936,
- "mb": 24.9,
+ "mb": 29.4,
  "attribution": "© OpenStreetMap contributors (ODbL)",
  "files": [
   {
@@ -91,11 +91,18 @@
    "h": "94211500e930"
   },
   {
+   "name": "fix.json.gz",
+   "kind": "data",
+   "key": "fix",
+   "size": 587,
+   "h": "5d75aa68b773"
+  },
+  {
    "name": "voice.json.gz",
    "kind": "voice",
    "key": "voice",
-   "size": 56485,
-   "h": "a8f99af89524"
+   "size": 69617,
+   "h": "77e5311b01f4"
   },
   {
    "name": "voice_000.json.gz",
@@ -196,11 +203,32 @@
    "h": "7511de5abd61"
   },
   {
-   "name": "fix.json.gz",
-   "kind": "data",
-   "key": "fix",
-   "size": 587,
-   "h": "5d75aa68b773"
+   "name": "voice_014.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1365428,
+   "h": "37943255cf7f"
+  },
+  {
+   "name": "voice_015.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1404809,
+   "h": "6a7010f42c32"
+  },
+  {
+   "name": "voice_016.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1387840,
+   "h": "0a0fe8c35712"
+  },
+  {
+   "name": "voice_017.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 378937,
+   "h": "e3234d3eef7e"
   }
  ]
 }
