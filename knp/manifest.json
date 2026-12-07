@@ -1,9 +1,9 @@
 {
  "id": "knp",
  "name": "Kanpur",
- "version": "202612071244",
+ "version": "202612071520",
  "tiles": 1264,
- "mb": 42.0,
+ "mb": 60.0,
  "attribution": "© OpenStreetMap contributors (ODbL)",
  "files": [
   {
@@ -87,8 +87,8 @@
    "name": "places.json.gz",
    "kind": "data",
    "key": "places",
-   "size": 647,
-   "h": "f5985d7047b1"
+   "size": 2947,
+   "h": "53a5182b1fa0"
   },
   {
    "name": "geo.json.gz",
@@ -108,8 +108,8 @@
    "name": "voice.json.gz",
    "kind": "voice",
    "key": "voice",
-   "size": 106439,
-   "h": "7aa8a1cb692f"
+   "size": 135415,
+   "h": "5300f6237615"
   },
   {
    "name": "voice_000.json.gz",
@@ -327,6 +327,97 @@
    "key": "voices",
    "size": 67563,
    "h": "63e201f04f69"
+  },
+  {
+   "name": "voice_031.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1413017,
+   "h": "408c932cb691"
+  },
+  {
+   "name": "voice_032.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1422147,
+   "h": "a6d475f34bf0"
+  },
+  {
+   "name": "voice_033.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1426432,
+   "h": "2ff9aaf19187"
+  },
+  {
+   "name": "voice_034.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1405868,
+   "h": "776769a8f5d7"
+  },
+  {
+   "name": "voice_035.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1435016,
+   "h": "3ee02e6684be"
+  },
+  {
+   "name": "voice_036.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1419170,
+   "h": "a9fa541e4908"
+  },
+  {
+   "name": "voice_037.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1414644,
+   "h": "f9536e0e92a5"
+  },
+  {
+   "name": "voice_038.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1430250,
+   "h": "2ccc86635d57"
+  },
+  {
+   "name": "voice_039.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1433799,
+   "h": "5fb5c904a561"
+  },
+  {
+   "name": "voice_040.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1414251,
+   "h": "1d11bbd68c6f"
+  },
+  {
+   "name": "voice_041.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1411868,
+   "h": "2edbe4e270e4"
+  },
+  {
+   "name": "voice_042.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1419498,
+   "h": "53cd6929eca7"
+  },
+  {
+   "name": "voice_043.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 869649,
+   "h": "d3203ede1685"
   }
  ]
 }
