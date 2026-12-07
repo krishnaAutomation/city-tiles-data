@@ -1,9 +1,9 @@
 {
  "id": "bpl",
  "name": "Bhopal",
- "version": "202612071244",
+ "version": "202612071625",
  "tiles": 827,
- "mb": 36.6,
+ "mb": 72.2,
  "attribution": "© OpenStreetMap contributors (ODbL)",
  "files": [
   {
@@ -94,8 +94,8 @@
    "name": "places.json.gz",
    "kind": "data",
    "key": "places",
-   "size": 4275,
-   "h": "135224fdfbf7"
+   "size": 5763,
+   "h": "dd3450e4d8a6"
   },
   {
    "name": "geo.json.gz",
@@ -115,8 +115,8 @@
    "name": "voice.json.gz",
    "kind": "voice",
    "key": "voice",
-   "size": 84557,
-   "h": "fb0b66a60a03"
+   "size": 139418,
+   "h": "50b1a8fa5691"
   },
   {
    "name": "voice_000.json.gz",
@@ -299,6 +299,188 @@
    "key": "voices",
    "size": 153584,
    "h": "3ce9a6c7230a"
+  },
+  {
+   "name": "voice_026.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1422165,
+   "h": "12873e643d67"
+  },
+  {
+   "name": "voice_027.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1421820,
+   "h": "e8b8ac9d9a92"
+  },
+  {
+   "name": "voice_028.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1415433,
+   "h": "e9f7b5e9adc5"
+  },
+  {
+   "name": "voice_029.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1419376,
+   "h": "3dcc697bf7cf"
+  },
+  {
+   "name": "voice_030.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1436390,
+   "h": "1df1a8c1ed15"
+  },
+  {
+   "name": "voice_031.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1427168,
+   "h": "d6516f12ce67"
+  },
+  {
+   "name": "voice_032.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1425644,
+   "h": "69e2fb488125"
+  },
+  {
+   "name": "voice_033.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1401257,
+   "h": "abf696f8df32"
+  },
+  {
+   "name": "voice_034.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1419590,
+   "h": "36d62d26909e"
+  },
+  {
+   "name": "voice_035.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1416095,
+   "h": "610fd2357c0b"
+  },
+  {
+   "name": "voice_036.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1431370,
+   "h": "3672361d6c9b"
+  },
+  {
+   "name": "voice_037.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1422873,
+   "h": "26f09188db78"
+  },
+  {
+   "name": "voice_038.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1419909,
+   "h": "4ce4d4391dff"
+  },
+  {
+   "name": "voice_039.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1399364,
+   "h": "cd3c9b11e3df"
+  },
+  {
+   "name": "voice_040.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1430513,
+   "h": "6f5ec12c4fbe"
+  },
+  {
+   "name": "voice_041.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1420240,
+   "h": "3ff70a9aa74d"
+  },
+  {
+   "name": "voice_042.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1407128,
+   "h": "07454f526a33"
+  },
+  {
+   "name": "voice_043.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1427416,
+   "h": "5ead166c0c1e"
+  },
+  {
+   "name": "voice_044.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1421954,
+   "h": "e5969d5afac7"
+  },
+  {
+   "name": "voice_045.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1413719,
+   "h": "f5b5ab13744c"
+  },
+  {
+   "name": "voice_046.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1426937,
+   "h": "4519f7f23c70"
+  },
+  {
+   "name": "voice_047.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1413255,
+   "h": "68fd466f2dbf"
+  },
+  {
+   "name": "voice_048.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1411690,
+   "h": "dfa3e8ef1c92"
+  },
+  {
+   "name": "voice_049.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1426630,
+   "h": "95e51f7124f8"
+  },
+  {
+   "name": "voice_050.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1420723,
+   "h": "86b95b4a9483"
+  },
+  {
+   "name": "voice_051.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 63478,
+   "h": "3b961b3badb8"
   }
  ]
 }

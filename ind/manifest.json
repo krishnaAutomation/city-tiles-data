@@ -1,9 +1,9 @@
 {
  "id": "ind",
  "name": "Indore",
- "version": "202612071244",
+ "version": "202612071625",
  "tiles": 846,
- "mb": 38.5,
+ "mb": 60.3,
  "attribution": "© OpenStreetMap contributors (ODbL)",
  "files": [
   {
@@ -108,8 +108,8 @@
    "name": "places.json.gz",
    "kind": "data",
    "key": "places",
-   "size": 1967,
-   "h": "db614f2808d6"
+   "size": 3420,
+   "h": "51a07e873c61"
   },
   {
    "name": "geo.json.gz",
@@ -129,8 +129,8 @@
    "name": "voice.json.gz",
    "kind": "voice",
    "key": "voice",
-   "size": 84300,
-   "h": "81ff70fd0670"
+   "size": 117930,
+   "h": "1ed6cd9df51a"
   },
   {
    "name": "voice_000.json.gz",
@@ -320,6 +320,118 @@
    "key": "voices",
    "size": 220937,
    "h": "b5ca27bc48e1"
+  },
+  {
+   "name": "voice_027.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1421281,
+   "h": "9911d252ff5d"
+  },
+  {
+   "name": "voice_028.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1419169,
+   "h": "482c4c7fb811"
+  },
+  {
+   "name": "voice_029.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1423477,
+   "h": "3008453d4411"
+  },
+  {
+   "name": "voice_030.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1442629,
+   "h": "95a613f6aec5"
+  },
+  {
+   "name": "voice_031.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1423307,
+   "h": "60cd91219d73"
+  },
+  {
+   "name": "voice_032.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1435751,
+   "h": "72a1f9cc4f6d"
+  },
+  {
+   "name": "voice_033.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1422639,
+   "h": "ace209871729"
+  },
+  {
+   "name": "voice_034.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1421717,
+   "h": "747b7fb97120"
+  },
+  {
+   "name": "voice_035.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1427626,
+   "h": "16eb976a7a70"
+  },
+  {
+   "name": "voice_036.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1426776,
+   "h": "699f64157021"
+  },
+  {
+   "name": "voice_037.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1415487,
+   "h": "c0ae5ba13f51"
+  },
+  {
+   "name": "voice_038.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1434720,
+   "h": "2396ee7777d8"
+  },
+  {
+   "name": "voice_039.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1435615,
+   "h": "c6c41e44b558"
+  },
+  {
+   "name": "voice_040.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1416927,
+   "h": "f83aca656fa8"
+  },
+  {
+   "name": "voice_041.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1419083,
+   "h": "c0511f66d627"
+  },
+  {
+   "name": "voice_042.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 420729,
+   "h": "fa006ebdf080"
   }
  ]
 }

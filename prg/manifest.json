@@ -1,9 +1,9 @@
 {
  "id": "prg",
  "name": "Prayagraj (Allahabad)",
- "version": "202612071244",
+ "version": "202612071625",
  "tiles": 936,
- "mb": 35.3,
+ "mb": 74.9,
  "attribution": "© OpenStreetMap contributors (ODbL)",
  "files": [
   {
@@ -80,8 +80,8 @@
    "name": "places.json.gz",
    "kind": "data",
    "key": "places",
-   "size": 1243,
-   "h": "99b2d929a3df"
+   "size": 4542,
+   "h": "fc98204ecf75"
   },
   {
    "name": "geo.json.gz",
@@ -101,8 +101,8 @@
    "name": "voice.json.gz",
    "kind": "voice",
    "key": "voice",
-   "size": 85476,
-   "h": "02951a552d16"
+   "size": 145677,
+   "h": "d0ea71660479"
   },
   {
    "name": "voice_000.json.gz",
@@ -278,6 +278,202 @@
    "key": "voices",
    "size": 179287,
    "h": "a28b4a464c41"
+  },
+  {
+   "name": "voice_025.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1414543,
+   "h": "006591643c61"
+  },
+  {
+   "name": "voice_026.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1424153,
+   "h": "8698365c9776"
+  },
+  {
+   "name": "voice_027.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1435773,
+   "h": "2cdcf44918aa"
+  },
+  {
+   "name": "voice_028.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1406823,
+   "h": "8ff797036a2c"
+  },
+  {
+   "name": "voice_029.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1406030,
+   "h": "ae02ef5ab60c"
+  },
+  {
+   "name": "voice_030.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1416105,
+   "h": "0eb246bc5477"
+  },
+  {
+   "name": "voice_031.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1431818,
+   "h": "e54bc23892a6"
+  },
+  {
+   "name": "voice_032.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1405395,
+   "h": "7764b23e99f9"
+  },
+  {
+   "name": "voice_033.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1418250,
+   "h": "436de2dbcf8d"
+  },
+  {
+   "name": "voice_034.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1403178,
+   "h": "29cf14026eb3"
+  },
+  {
+   "name": "voice_035.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1416207,
+   "h": "c4d7b54fdbe6"
+  },
+  {
+   "name": "voice_036.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1412654,
+   "h": "def4163de0f4"
+  },
+  {
+   "name": "voice_037.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1418896,
+   "h": "51dd1937ed86"
+  },
+  {
+   "name": "voice_038.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1421551,
+   "h": "a55b486e6400"
+  },
+  {
+   "name": "voice_039.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1418068,
+   "h": "b757a437158c"
+  },
+  {
+   "name": "voice_040.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1416237,
+   "h": "06808c4ce07c"
+  },
+  {
+   "name": "voice_041.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1412605,
+   "h": "e56fc1bc5671"
+  },
+  {
+   "name": "voice_042.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1430727,
+   "h": "2eca8385a0f3"
+  },
+  {
+   "name": "voice_043.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1429117,
+   "h": "2c9ab88e224d"
+  },
+  {
+   "name": "voice_044.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1421310,
+   "h": "83c11a221929"
+  },
+  {
+   "name": "voice_045.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1427919,
+   "h": "01a044463777"
+  },
+  {
+   "name": "voice_046.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1427587,
+   "h": "2ccfd84ecd8f"
+  },
+  {
+   "name": "voice_047.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1416338,
+   "h": "476e53a9e769"
+  },
+  {
+   "name": "voice_048.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1411310,
+   "h": "27d24fd0f7c4"
+  },
+  {
+   "name": "voice_049.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1412502,
+   "h": "bb7a935ae117"
+  },
+  {
+   "name": "voice_050.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1412039,
+   "h": "26457f400a31"
+  },
+  {
+   "name": "voice_051.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1426214,
+   "h": "d75fdb6a5d2b"
+  },
+  {
+   "name": "voice_052.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1285884,
+   "h": "23c44319ed14"
   }
  ]
 }
