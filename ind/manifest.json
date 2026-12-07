@@ -1,9 +1,9 @@
 {
  "id": "ind",
  "name": "Indore",
- "version": "202612051720",
+ "version": "202612071244",
  "tiles": 846,
- "mb": 36.8,
+ "mb": 38.5,
  "attribution": "© OpenStreetMap contributors (ODbL)",
  "files": [
   {
@@ -129,8 +129,8 @@
    "name": "voice.json.gz",
    "kind": "voice",
    "key": "voice",
-   "size": 79776,
-   "h": "7a5176f20cc2"
+   "size": 84300,
+   "h": "81ff70fd0670"
   },
   {
    "name": "voice_000.json.gz",
@@ -306,6 +306,20 @@
    "key": "voices",
    "size": 72442,
    "h": "90f706296ea4"
+  },
+  {
+   "name": "voice_025.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1398819,
+   "h": "2a1bd7c8dea6"
+  },
+  {
+   "name": "voice_026.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 220937,
+   "h": "b5ca27bc48e1"
   }
  ]
 }
