@@ -1,9 +1,9 @@
 {
  "id": "prg",
  "name": "Prayagraj (Allahabad)",
- "version": "202612071917",
+ "version": "202612072059",
  "tiles": 936,
- "mb": 75.6,
+ "mb": 76.0,
  "attribution": "© OpenStreetMap contributors (ODbL)",
  "files": [
   {
@@ -101,8 +101,8 @@
    "name": "voice.json.gz",
    "kind": "voice",
    "key": "voice",
-   "size": 147511,
-   "h": "260e3a1a60b2"
+   "size": 148639,
+   "h": "7952ad07c812"
   },
   {
    "name": "voice_000.json.gz",
@@ -488,6 +488,13 @@
    "key": "voices",
    "size": 209122,
    "h": "9e03d3e0e24c"
+  },
+  {
+   "name": "voice_055.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 419610,
+   "h": "82f5ef0554c3"
   }
  ]
 }
