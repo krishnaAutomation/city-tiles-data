@@ -1,0 +1,703 @@
+{
+ "id": "kol",
+ "name": "Kolkata",
+ "version": "202612082053",
+ "tiles": 1084,
+ "mb": 116.2,
+ "attribution": "© OpenStreetMap contributors (ODbL)",
+ "files": [
+  {
+   "name": "tiles_000.json.gz",
+   "kind": "tiles",
+   "key": "tiles",
+   "size": 732771,
+   "h": "52956c961bfb"
+  },
+  {
+   "name": "tiles_001.json.gz",
+   "kind": "tiles",
+   "key": "tiles",
+   "size": 751746,
+   "h": "06d7dc921dd9"
+  },
+  {
+   "name": "tiles_002.json.gz",
+   "kind": "tiles",
+   "key": "tiles",
+   "size": 738482,
+   "h": "21dc62aebb29"
+  },
+  {
+   "name": "tiles_003.json.gz",
+   "kind": "tiles",
+   "key": "tiles",
+   "size": 732668,
+   "h": "1c543e221ef1"
+  },
+  {
+   "name": "tiles_004.json.gz",
+   "kind": "tiles",
+   "key": "tiles",
+   "size": 726178,
+   "h": "48a7fa12d32c"
+  },
+  {
+   "name": "tiles_005.json.gz",
+   "kind": "tiles",
+   "key": "tiles",
+   "size": 756714,
+   "h": "b51e53ce971a"
+  },
+  {
+   "name": "tiles_006.json.gz",
+   "kind": "tiles",
+   "key": "tiles",
+   "size": 743012,
+   "h": "90c16d6b4cd7"
+  },
+  {
+   "name": "tiles_007.json.gz",
+   "kind": "tiles",
+   "key": "tiles",
+   "size": 725545,
+   "h": "c78fbd57aadf"
+  },
+  {
+   "name": "tiles_008.json.gz",
+   "kind": "tiles",
+   "key": "tiles",
+   "size": 725636,
+   "h": "259e4bca82dc"
+  },
+  {
+   "name": "tiles_009.json.gz",
+   "kind": "tiles",
+   "key": "tiles",
+   "size": 751269,
+   "h": "61f9c22930ec"
+  },
+  {
+   "name": "tiles_010.json.gz",
+   "kind": "tiles",
+   "key": "tiles",
+   "size": 759500,
+   "h": "cc4ed9343c71"
+  },
+  {
+   "name": "tiles_011.json.gz",
+   "kind": "tiles",
+   "key": "tiles",
+   "size": 729672,
+   "h": "b1a2576c1de1"
+  },
+  {
+   "name": "tiles_012.json.gz",
+   "kind": "tiles",
+   "key": "tiles",
+   "size": 735073,
+   "h": "77a95d902628"
+  },
+  {
+   "name": "tiles_013.json.gz",
+   "kind": "tiles",
+   "key": "tiles",
+   "size": 740356,
+   "h": "3b30e029a8c5"
+  },
+  {
+   "name": "tiles_014.json.gz",
+   "kind": "tiles",
+   "key": "tiles",
+   "size": 764715,
+   "h": "aba06724e237"
+  },
+  {
+   "name": "tiles_015.json.gz",
+   "kind": "tiles",
+   "key": "tiles",
+   "size": 764424,
+   "h": "f587938d055e"
+  },
+  {
+   "name": "tiles_016.json.gz",
+   "kind": "tiles",
+   "key": "tiles",
+   "size": 740190,
+   "h": "48595a38a688"
+  },
+  {
+   "name": "tiles_017.json.gz",
+   "kind": "tiles",
+   "key": "tiles",
+   "size": 767808,
+   "h": "7d33a1c2ea10"
+  },
+  {
+   "name": "tiles_018.json.gz",
+   "kind": "tiles",
+   "key": "tiles",
+   "size": 754823,
+   "h": "7df5df923e57"
+  },
+  {
+   "name": "tiles_019.json.gz",
+   "kind": "tiles",
+   "key": "tiles",
+   "size": 733668,
+   "h": "a76b735f5ceb"
+  },
+  {
+   "name": "tiles_020.json.gz",
+   "kind": "tiles",
+   "key": "tiles",
+   "size": 736040,
+   "h": "0ab61b6634ae"
+  },
+  {
+   "name": "tiles_021.json.gz",
+   "kind": "tiles",
+   "key": "tiles",
+   "size": 731330,
+   "h": "005d70e9ddfd"
+  },
+  {
+   "name": "tiles_022.json.gz",
+   "kind": "tiles",
+   "key": "tiles",
+   "size": 734394,
+   "h": "046df48b55d7"
+  },
+  {
+   "name": "tiles_023.json.gz",
+   "kind": "tiles",
+   "key": "tiles",
+   "size": 74425,
+   "h": "1b1e1287df1c"
+  },
+  {
+   "name": "index.json.gz",
+   "kind": "data",
+   "key": "index",
+   "size": 8553,
+   "h": "86d2c21ac6a2"
+  },
+  {
+   "name": "nav.json.gz",
+   "kind": "data",
+   "key": "nav",
+   "size": 224555,
+   "h": "bd4eafbb7acd"
+  },
+  {
+   "name": "places.json.gz",
+   "kind": "data",
+   "key": "places",
+   "size": 17481,
+   "h": "75bbccde1d0c"
+  },
+  {
+   "name": "geo.json.gz",
+   "kind": "data",
+   "key": "geo",
+   "size": 12806,
+   "h": "28122939a5cf"
+  },
+  {
+   "name": "voice.json.gz",
+   "kind": "voice",
+   "key": "voice",
+   "size": 173950,
+   "h": "6202ad0a7d95"
+  },
+  {
+   "name": "voice_000.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1452109,
+   "h": "284f8d4ec9b3"
+  },
+  {
+   "name": "voice_001.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1443826,
+   "h": "9abae1357913"
+  },
+  {
+   "name": "voice_002.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1430591,
+   "h": "3754728a789e"
+  },
+  {
+   "name": "voice_003.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1435752,
+   "h": "3724e755aa77"
+  },
+  {
+   "name": "voice_004.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1438776,
+   "h": "1611653208be"
+  },
+  {
+   "name": "voice_005.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1433483,
+   "h": "0ec0fe5d140c"
+  },
+  {
+   "name": "voice_006.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1450254,
+   "h": "6d2fcbe635d3"
+  },
+  {
+   "name": "voice_007.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1455059,
+   "h": "03d8fedbd464"
+  },
+  {
+   "name": "voice_008.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1432661,
+   "h": "0a968628e03d"
+  },
+  {
+   "name": "voice_009.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1437867,
+   "h": "86f54bab1505"
+  },
+  {
+   "name": "voice_010.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1423847,
+   "h": "a78dcd180626"
+  },
+  {
+   "name": "voice_011.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1430657,
+   "h": "0f26a1639e42"
+  },
+  {
+   "name": "voice_012.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1422767,
+   "h": "394704fc2e1c"
+  },
+  {
+   "name": "voice_013.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1426176,
+   "h": "c391e9fb9dec"
+  },
+  {
+   "name": "voice_014.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1447951,
+   "h": "a0e120d41edb"
+  },
+  {
+   "name": "voice_015.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1441180,
+   "h": "37b160f7cc8d"
+  },
+  {
+   "name": "voice_016.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1438201,
+   "h": "fc9f21466fe7"
+  },
+  {
+   "name": "voice_017.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1430848,
+   "h": "6e17c7c04b8e"
+  },
+  {
+   "name": "voice_018.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1431650,
+   "h": "e08cc1635552"
+  },
+  {
+   "name": "voice_019.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1445295,
+   "h": "f049426ce3e9"
+  },
+  {
+   "name": "voice_020.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1442808,
+   "h": "885a5f3d1ba2"
+  },
+  {
+   "name": "voice_021.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1431296,
+   "h": "9afb2a78dbcd"
+  },
+  {
+   "name": "voice_022.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1432254,
+   "h": "d9f67ebd825e"
+  },
+  {
+   "name": "voice_023.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1443057,
+   "h": "88aa6c66264d"
+  },
+  {
+   "name": "voice_024.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1435655,
+   "h": "453adbf24aea"
+  },
+  {
+   "name": "voice_025.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1445316,
+   "h": "7d44e01f4334"
+  },
+  {
+   "name": "voice_026.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1455168,
+   "h": "79274c1e4a9a"
+  },
+  {
+   "name": "voice_027.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1430879,
+   "h": "35751415727a"
+  },
+  {
+   "name": "voice_028.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1444154,
+   "h": "2e10a53d7607"
+  },
+  {
+   "name": "voice_029.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1423805,
+   "h": "1891c59f1db2"
+  },
+  {
+   "name": "voice_030.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1452369,
+   "h": "bee6b0b4b61d"
+  },
+  {
+   "name": "voice_031.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1438553,
+   "h": "e0fffc748efb"
+  },
+  {
+   "name": "voice_032.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1443017,
+   "h": "dc6de9046dcd"
+  },
+  {
+   "name": "voice_033.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1425571,
+   "h": "505c6023d510"
+  },
+  {
+   "name": "voice_034.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1445439,
+   "h": "6318ab46c9fb"
+  },
+  {
+   "name": "voice_035.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1438143,
+   "h": "4237a3faccfc"
+  },
+  {
+   "name": "voice_036.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1439763,
+   "h": "4cc3c76b5d4d"
+  },
+  {
+   "name": "voice_037.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1418533,
+   "h": "5b3a594dc43d"
+  },
+  {
+   "name": "voice_038.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1445975,
+   "h": "a47437012e4b"
+  },
+  {
+   "name": "voice_039.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1440483,
+   "h": "51a6f3a2c918"
+  },
+  {
+   "name": "voice_040.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1423593,
+   "h": "1cc0730360c0"
+  },
+  {
+   "name": "voice_041.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1420705,
+   "h": "975ee657489f"
+  },
+  {
+   "name": "voice_042.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1448651,
+   "h": "22b0b91aa569"
+  },
+  {
+   "name": "voice_043.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1437936,
+   "h": "dd90defc2d9d"
+  },
+  {
+   "name": "voice_044.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1448873,
+   "h": "83e95f8cf19b"
+  },
+  {
+   "name": "voice_045.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1434077,
+   "h": "4ba6816aadb0"
+  },
+  {
+   "name": "voice_046.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1460486,
+   "h": "c249b01dcec0"
+  },
+  {
+   "name": "voice_047.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1440185,
+   "h": "8ed20e1f5003"
+  },
+  {
+   "name": "voice_048.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1426686,
+   "h": "cb3626733e12"
+  },
+  {
+   "name": "voice_049.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1422325,
+   "h": "99c0fd1c4435"
+  },
+  {
+   "name": "voice_050.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1429713,
+   "h": "532e83882a02"
+  },
+  {
+   "name": "voice_051.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1444763,
+   "h": "023c179c6965"
+  },
+  {
+   "name": "voice_052.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1434963,
+   "h": "decedc3b5072"
+  },
+  {
+   "name": "voice_053.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1440809,
+   "h": "a3b02a6e67b1"
+  },
+  {
+   "name": "voice_054.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1443251,
+   "h": "22d615417dce"
+  },
+  {
+   "name": "voice_055.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1438865,
+   "h": "bd55a3474945"
+  },
+  {
+   "name": "voice_056.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1432604,
+   "h": "1b2c85347954"
+  },
+  {
+   "name": "voice_057.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1431005,
+   "h": "8ef975042a2e"
+  },
+  {
+   "name": "voice_058.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1417294,
+   "h": "cb58176eaf48"
+  },
+  {
+   "name": "voice_059.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1437156,
+   "h": "7c8cefe0bd4a"
+  },
+  {
+   "name": "voice_060.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1431118,
+   "h": "4868d20d4adc"
+  },
+  {
+   "name": "voice_061.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1431252,
+   "h": "4dfdbdf8c34e"
+  },
+  {
+   "name": "voice_062.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1452218,
+   "h": "720f6d81a0fe"
+  },
+  {
+   "name": "voice_063.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1430820,
+   "h": "10eb9a1cbaea"
+  },
+  {
+   "name": "voice_064.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1434459,
+   "h": "4544e24bd268"
+  },
+  {
+   "name": "voice_065.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1441383,
+   "h": "7622aa3a17bb"
+  },
+  {
+   "name": "voice_066.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1429754,
+   "h": "0dfcc5539617"
+  },
+  {
+   "name": "voice_067.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1432077,
+   "h": "e9eb0fb09f64"
+  },
+  {
+   "name": "voice_068.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 856836,
+   "h": "4e6ba5c32bcf"
+  },
+  {
+   "name": "fix.json.gz",
+   "kind": "data",
+   "key": "fix",
+   "size": 502,
+   "h": "e2a5b6dec37a"
+  }
+ ]
+}
