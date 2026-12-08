@@ -11,5 +11,17 @@
     "leh": false,
     "mumbai": false,
     "ooty": false
+  },
+  "rewards": {
+    "startCash": 2500000,
+    "cashReward": 100000,
+    "cashOn": true,
+    "missileReward": 100,
+    "missileOn": true,
+    "adMissiles": 20,
+    "adCash": 200000,
+    "adCashMax": 0,
+    "adCashGap": 30,
+    "notify": true
   }
 }
