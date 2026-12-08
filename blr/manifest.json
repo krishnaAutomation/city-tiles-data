@@ -1,9 +1,9 @@
 {
  "id": "blr",
  "name": "Bengaluru",
- "version": "202612072101",
+ "version": "202612081512",
  "tiles": 3282,
- "mb": 84.5,
+ "mb": 87.7,
  "attribution": "© OpenStreetMap contributors (ODbL)",
  "files": [
   {
@@ -246,17 +246,17 @@
   },
   {
    "name": "vlines.json.gz",
-   "size": 93972,
+   "size": 94884,
    "kind": "data",
    "key": "vlines",
-   "h": "e8947a8d9193"
+   "h": "73ad580b0237"
   },
   {
    "name": "vvoices.json.gz",
-   "size": 92076,
+   "size": 93034,
    "kind": "data",
    "key": "vvoices",
-   "h": "fe83874efb8f"
+   "h": "96158d99787e"
   },
   {
    "name": "geo.json.gz",
@@ -264,41 +264,6 @@
    "kind": "data",
    "key": "geo",
    "h": "8fcb29ef4dbe"
-  },
-  {
-   "name": "voice_000.json.gz",
-   "size": 1028282,
-   "kind": "clips",
-   "key": "voice",
-   "h": "ab1b23633dfc"
-  },
-  {
-   "name": "voice_001.json.gz",
-   "size": 989836,
-   "kind": "clips",
-   "key": "voice",
-   "h": "7439dfeadb2d"
-  },
-  {
-   "name": "voice_002.json.gz",
-   "size": 993631,
-   "kind": "clips",
-   "key": "voice",
-   "h": "84e6af492751"
-  },
-  {
-   "name": "voice_003.json.gz",
-   "size": 989105,
-   "kind": "clips",
-   "key": "voice",
-   "h": "c3d3e09f0a4d"
-  },
-  {
-   "name": "voice_004.json.gz",
-   "size": 988421,
-   "kind": "clips",
-   "key": "voice",
-   "h": "0a65cfdfe6c3"
   },
   {
    "name": "voice_005.json.gz",
@@ -322,39 +287,11 @@
    "h": "a01592613db1"
   },
   {
-   "name": "voice_008.json.gz",
-   "size": 982281,
-   "kind": "clips",
-   "key": "voice",
-   "h": "cc3ddcd2d48c"
-  },
-  {
-   "name": "voice_009.json.gz",
-   "size": 979692,
-   "kind": "clips",
-   "key": "voice",
-   "h": "ddcbb30baf21"
-  },
-  {
-   "name": "voice_010.json.gz",
-   "size": 995069,
-   "kind": "clips",
-   "key": "voice",
-   "h": "dfe75c7035d8"
-  },
-  {
    "name": "voice_011.json.gz",
    "size": 1023818,
    "kind": "clips",
    "key": "voice",
    "h": "ebf2c95d9d44"
-  },
-  {
-   "name": "voice_012.json.gz",
-   "size": 1026766,
-   "kind": "clips",
-   "key": "voice",
-   "h": "8c46b52562e7"
   },
   {
    "name": "voice_013.json.gz",
@@ -364,32 +301,11 @@
    "h": "58f806689fab"
   },
   {
-   "name": "voice_014.json.gz",
-   "size": 1007338,
-   "kind": "clips",
-   "key": "voice",
-   "h": "03a7c775b350"
-  },
-  {
    "name": "voice_015.json.gz",
    "size": 1003571,
    "kind": "clips",
    "key": "voice",
    "h": "e36cd762ecc4"
-  },
-  {
-   "name": "voice_016.json.gz",
-   "size": 1015145,
-   "kind": "clips",
-   "key": "voice",
-   "h": "fe3f007617bf"
-  },
-  {
-   "name": "voice_017.json.gz",
-   "size": 1028154,
-   "kind": "clips",
-   "key": "voice",
-   "h": "0afd701dbc82"
   },
   {
    "name": "voice_018.json.gz",
@@ -406,13 +322,6 @@
    "h": "6de7ee0ee4bf"
   },
   {
-   "name": "voice_020.json.gz",
-   "size": 1034189,
-   "kind": "clips",
-   "key": "voice",
-   "h": "818373d2d7d5"
-  },
-  {
    "name": "voice_021.json.gz",
    "size": 1015767,
    "kind": "clips",
@@ -427,25 +336,11 @@
    "h": "61dfdc9afcf2"
   },
   {
-   "name": "voice_023.json.gz",
-   "size": 1025841,
-   "kind": "clips",
-   "key": "voice",
-   "h": "e6c041a1b3cd"
-  },
-  {
    "name": "voice_024.json.gz",
    "size": 1023502,
    "kind": "clips",
    "key": "voice",
    "h": "47e5609fd44b"
-  },
-  {
-   "name": "voice_025.json.gz",
-   "size": 1033838,
-   "kind": "clips",
-   "key": "voice",
-   "h": "b4cb2a76757b"
   },
   {
    "name": "voice_026.json.gz",
@@ -455,13 +350,6 @@
    "h": "2da65b61231e"
   },
   {
-   "name": "voice_027.json.gz",
-   "size": 1005910,
-   "kind": "clips",
-   "key": "voice",
-   "h": "21ed3cb19ee5"
-  },
-  {
    "name": "voice_028.json.gz",
    "size": 989508,
    "kind": "clips",
@@ -469,46 +357,11 @@
    "h": "06e223573514"
   },
   {
-   "name": "voice_029.json.gz",
-   "size": 953600,
-   "kind": "clips",
-   "key": "voice",
-   "h": "1854d81071ed"
-  },
-  {
-   "name": "voice_030.json.gz",
-   "size": 1031045,
-   "kind": "clips",
-   "key": "voice",
-   "h": "cf9f7acfff97"
-  },
-  {
-   "name": "voice_031.json.gz",
-   "size": 1020306,
-   "kind": "clips",
-   "key": "voice",
-   "h": "337b70944da4"
-  },
-  {
    "name": "voice_032.json.gz",
    "size": 976634,
    "kind": "clips",
    "key": "voice",
    "h": "8390ece362b7"
-  },
-  {
-   "name": "voice_033.json.gz",
-   "size": 1021049,
-   "kind": "clips",
-   "key": "voice",
-   "h": "5ce1d79f3fe1"
-  },
-  {
-   "name": "voice_034.json.gz",
-   "size": 1021885,
-   "kind": "clips",
-   "key": "voice",
-   "h": "cbf26f173ae3"
   },
   {
    "name": "voice_035.json.gz",
@@ -525,27 +378,6 @@
    "h": "cb832632024a"
   },
   {
-   "name": "voice_037.json.gz",
-   "size": 1037039,
-   "kind": "clips",
-   "key": "voice",
-   "h": "23647615c786"
-  },
-  {
-   "name": "voice_038.json.gz",
-   "size": 1013121,
-   "kind": "clips",
-   "key": "voice",
-   "h": "f138b9a30792"
-  },
-  {
-   "name": "voice_039.json.gz",
-   "size": 1012848,
-   "kind": "clips",
-   "key": "voice",
-   "h": "a2f5ea047a09"
-  },
-  {
    "name": "voice_040.json.gz",
    "size": 1001798,
    "kind": "clips",
@@ -553,46 +385,11 @@
    "h": "6d56cb714a7e"
   },
   {
-   "name": "voice_041.json.gz",
-   "size": 993179,
-   "kind": "clips",
-   "key": "voice",
-   "h": "2f53a44aa4bf"
-  },
-  {
    "name": "voice_042.json.gz",
    "size": 1025587,
    "kind": "clips",
    "key": "voice",
    "h": "357a892efc89"
-  },
-  {
-   "name": "voice_043.json.gz",
-   "size": 1031374,
-   "kind": "clips",
-   "key": "voice",
-   "h": "c942e312c39e"
-  },
-  {
-   "name": "voice_044.json.gz",
-   "size": 1020138,
-   "kind": "clips",
-   "key": "voice",
-   "h": "3144bb63d866"
-  },
-  {
-   "name": "voice_045.json.gz",
-   "size": 1034249,
-   "kind": "clips",
-   "key": "voice",
-   "h": "157d1efe099b"
-  },
-  {
-   "name": "voice_046.json.gz",
-   "size": 903132,
-   "kind": "clips",
-   "key": "voice",
-   "h": "2f8e136c3efc"
   },
   {
    "name": "voice_047.json.gz",
@@ -623,13 +420,6 @@
    "h": "cb343984214c"
   },
   {
-   "name": "voice_051.json.gz",
-   "size": 1013908,
-   "kind": "clips",
-   "key": "voice",
-   "h": "b4fd09c5479a"
-  },
-  {
    "name": "voice_052.json.gz",
    "size": 1017720,
    "kind": "clips",
@@ -637,32 +427,11 @@
    "h": "b546d5d2978e"
   },
   {
-   "name": "voice_053.json.gz",
-   "size": 1034518,
-   "kind": "clips",
-   "key": "voice",
-   "h": "62c227d87407"
-  },
-  {
-   "name": "voice_054.json.gz",
-   "size": 1047231,
-   "kind": "clips",
-   "key": "voice",
-   "h": "41c2f2ec43a7"
-  },
-  {
    "name": "voice_055.json.gz",
    "size": 1018370,
    "kind": "clips",
    "key": "voice",
    "h": "e541dce2b8a0"
-  },
-  {
-   "name": "voice_056.json.gz",
-   "size": 1056428,
-   "kind": "clips",
-   "key": "voice",
-   "h": "fb2f4f55ca4c"
   },
   {
    "name": "voice_057.json.gz",
@@ -677,20 +446,6 @@
    "kind": "clips",
    "key": "voice",
    "h": "67b2a4eb28b0"
-  },
-  {
-   "name": "voice_059.json.gz",
-   "size": 1001551,
-   "kind": "clips",
-   "key": "voice",
-   "h": "5b0e846dcab8"
-  },
-  {
-   "name": "voice_060.json.gz",
-   "size": 129275,
-   "kind": "clips",
-   "key": "voice",
-   "h": "ff209accc089"
   },
   {
    "name": "voice_061.json.gz",
@@ -712,6 +467,272 @@
    "kind": "clips",
    "key": "voice",
    "h": "42c96c6c6019"
+  },
+  {
+   "name": "voice_064.json.gz",
+   "size": 1033795,
+   "kind": "clips",
+   "key": "voice",
+   "h": "effc9e4cbefc"
+  },
+  {
+   "name": "voice_065.json.gz",
+   "size": 982446,
+   "kind": "clips",
+   "key": "voice",
+   "h": "55088eed9914"
+  },
+  {
+   "name": "voice_066.json.gz",
+   "size": 991748,
+   "kind": "clips",
+   "key": "voice",
+   "h": "27a19655b652"
+  },
+  {
+   "name": "voice_067.json.gz",
+   "size": 982330,
+   "kind": "clips",
+   "key": "voice",
+   "h": "97b148ed8ce4"
+  },
+  {
+   "name": "voice_068.json.gz",
+   "size": 984740,
+   "kind": "clips",
+   "key": "voice",
+   "h": "4d0d48cf05cf"
+  },
+  {
+   "name": "voice_069.json.gz",
+   "size": 974249,
+   "kind": "clips",
+   "key": "voice",
+   "h": "17c0b1a00094"
+  },
+  {
+   "name": "voice_070.json.gz",
+   "size": 971479,
+   "kind": "clips",
+   "key": "voice",
+   "h": "e9039beb7f70"
+  },
+  {
+   "name": "voice_071.json.gz",
+   "size": 991788,
+   "kind": "clips",
+   "key": "voice",
+   "h": "c6805bbc40b4"
+  },
+  {
+   "name": "voice_072.json.gz",
+   "size": 1014035,
+   "kind": "clips",
+   "key": "voice",
+   "h": "8574cbd1ed44"
+  },
+  {
+   "name": "voice_073.json.gz",
+   "size": 1018498,
+   "kind": "clips",
+   "key": "voice",
+   "h": "ef5f19d208d6"
+  },
+  {
+   "name": "voice_074.json.gz",
+   "size": 986491,
+   "kind": "clips",
+   "key": "voice",
+   "h": "c842fe08801c"
+  },
+  {
+   "name": "voice_075.json.gz",
+   "size": 1032919,
+   "kind": "clips",
+   "key": "voice",
+   "h": "319f74133623"
+  },
+  {
+   "name": "voice_076.json.gz",
+   "size": 1066583,
+   "kind": "clips",
+   "key": "voice",
+   "h": "c9d68b731310"
+  },
+  {
+   "name": "voice_077.json.gz",
+   "size": 1025411,
+   "kind": "clips",
+   "key": "voice",
+   "h": "3cfbdf5485e4"
+  },
+  {
+   "name": "voice_078.json.gz",
+   "size": 1034310,
+   "kind": "clips",
+   "key": "voice",
+   "h": "17e857cc2721"
+  },
+  {
+   "name": "voice_079.json.gz",
+   "size": 1017042,
+   "kind": "clips",
+   "key": "voice",
+   "h": "0fc2ba57ab80"
+  },
+  {
+   "name": "voice_080.json.gz",
+   "size": 1024068,
+   "kind": "clips",
+   "key": "voice",
+   "h": "6f210293c7ec"
+  },
+  {
+   "name": "voice_081.json.gz",
+   "size": 974082,
+   "kind": "clips",
+   "key": "voice",
+   "h": "e2154a749605"
+  },
+  {
+   "name": "voice_082.json.gz",
+   "size": 983134,
+   "kind": "clips",
+   "key": "voice",
+   "h": "994a123041b0"
+  },
+  {
+   "name": "voice_083.json.gz",
+   "size": 1024099,
+   "kind": "clips",
+   "key": "voice",
+   "h": "bc1ebf163883"
+  },
+  {
+   "name": "voice_084.json.gz",
+   "size": 1012429,
+   "kind": "clips",
+   "key": "voice",
+   "h": "341d6701c077"
+  },
+  {
+   "name": "voice_085.json.gz",
+   "size": 1015115,
+   "kind": "clips",
+   "key": "voice",
+   "h": "139f3f03c6cb"
+  },
+  {
+   "name": "voice_086.json.gz",
+   "size": 1037437,
+   "kind": "clips",
+   "key": "voice",
+   "h": "aa26ec891c2e"
+  },
+  {
+   "name": "voice_087.json.gz",
+   "size": 894859,
+   "kind": "clips",
+   "key": "voice",
+   "h": "338025264b37"
+  },
+  {
+   "name": "voice_088.json.gz",
+   "size": 1014756,
+   "kind": "clips",
+   "key": "voice",
+   "h": "ce8f4baa5c1c"
+  },
+  {
+   "name": "voice_089.json.gz",
+   "size": 1003979,
+   "kind": "clips",
+   "key": "voice",
+   "h": "d70d9d7cfa1e"
+  },
+  {
+   "name": "voice_090.json.gz",
+   "size": 991861,
+   "kind": "clips",
+   "key": "voice",
+   "h": "91435e1b4279"
+  },
+  {
+   "name": "voice_091.json.gz",
+   "size": 1025388,
+   "kind": "clips",
+   "key": "voice",
+   "h": "31fc28c70287"
+  },
+  {
+   "name": "voice_092.json.gz",
+   "size": 1033972,
+   "kind": "clips",
+   "key": "voice",
+   "h": "3470223ec7c6"
+  },
+  {
+   "name": "voice_093.json.gz",
+   "size": 1021523,
+   "kind": "clips",
+   "key": "voice",
+   "h": "59fef973b718"
+  },
+  {
+   "name": "voice_094.json.gz",
+   "size": 902133,
+   "kind": "clips",
+   "key": "voice",
+   "h": "15020ea322a0"
+  },
+  {
+   "name": "voice_095.json.gz",
+   "size": 1011975,
+   "kind": "clips",
+   "key": "voice",
+   "h": "bc13f370098c"
+  },
+  {
+   "name": "voice_096.json.gz",
+   "size": 1027804,
+   "kind": "clips",
+   "key": "voice",
+   "h": "332b444f7007"
+  },
+  {
+   "name": "voice_097.json.gz",
+   "size": 1026145,
+   "kind": "clips",
+   "key": "voice",
+   "h": "e32ff8272451"
+  },
+  {
+   "name": "voice_098.json.gz",
+   "size": 1037413,
+   "kind": "clips",
+   "key": "voice",
+   "h": "0ebbc736ff24"
+  },
+  {
+   "name": "voice_099.json.gz",
+   "size": 1037723,
+   "kind": "clips",
+   "key": "voice",
+   "h": "fc821557a966"
+  },
+  {
+   "name": "voice_100.json.gz",
+   "size": 1011234,
+   "kind": "clips",
+   "key": "voice",
+   "h": "3eb9584db9a9"
+  },
+  {
+   "name": "voice_101.json.gz",
+   "size": 417681,
+   "kind": "clips",
+   "key": "voice",
+   "h": "00eb4d20e5d5"
   }
  ]
 }
