@@ -1,9 +1,9 @@
 {
  "id": "bpl",
  "name": "Bhopal",
- "version": "202612081551",
+ "version": "202612091314",
  "tiles": 827,
- "mb": 74.2,
+ "mb": 74.3,
  "attribution": "© OpenStreetMap contributors (ODbL)",
  "files": [
   {
@@ -115,8 +115,8 @@
    "name": "voice.json.gz",
    "kind": "voice",
    "key": "voice",
-   "size": 143064,
-   "h": "9b821fbdf519"
+   "size": 143221,
+   "h": "9d2a05d345a2"
   },
   {
    "name": "voice_000.json.gz",
@@ -516,6 +516,13 @@
    "key": "voices",
    "size": 24481,
    "h": "9f21c787cd20"
+  },
+  {
+   "name": "voice_057.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 78196,
+   "h": "897f0b20e073"
   }
  ]
 }

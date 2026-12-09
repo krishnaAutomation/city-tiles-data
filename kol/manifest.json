@@ -1,9 +1,9 @@
 {
  "id": "kol",
  "name": "Kolkata",
- "version": "202612082053",
+ "version": "202612091314",
  "tiles": 1084,
- "mb": 116.2,
+ "mb": 116.3,
  "attribution": "© OpenStreetMap contributors (ODbL)",
  "files": [
   {
@@ -203,11 +203,18 @@
    "h": "28122939a5cf"
   },
   {
+   "name": "fix.json.gz",
+   "kind": "data",
+   "key": "fix",
+   "size": 502,
+   "h": "e2a5b6dec37a"
+  },
+  {
    "name": "voice.json.gz",
    "kind": "voice",
    "key": "voice",
-   "size": 173950,
-   "h": "6202ad0a7d95"
+   "size": 174099,
+   "h": "55b06cda3809"
   },
   {
    "name": "voice_000.json.gz",
@@ -693,11 +700,11 @@
    "h": "4e6ba5c32bcf"
   },
   {
-   "name": "fix.json.gz",
-   "kind": "data",
-   "key": "fix",
-   "size": 502,
-   "h": "e2a5b6dec37a"
+   "name": "voice_069.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 87036,
+   "h": "e7da35a59026"
   }
  ]
 }
