@@ -1,9 +1,9 @@
 {
  "id": "jbp",
  "name": "Jabalpur",
- "version": "202612091657",
+ "version": "202612091801",
  "tiles": 1247,
- "mb": 74.3,
+ "mb": 74.4,
  "attribution": "© OpenStreetMap contributors (ODbL)",
  "files": [
   {
@@ -80,8 +80,8 @@
    "name": "voice.json.gz",
    "kind": "voice",
    "key": "voice",
-   "size": 156019,
-   "h": "7c17970cd362"
+   "size": 156213,
+   "h": "350873f8c520"
   },
   {
    "name": "voice_000.json.gz",
@@ -509,6 +509,20 @@
    "key": "voices",
    "size": 448460,
    "h": "a979ef9ec589"
+  },
+  {
+   "name": "voice_061.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 62137,
+   "h": "7e2efd1efcda"
+  },
+  {
+   "name": "voice_062.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 83839,
+   "h": "02cd00b03521"
   }
  ]
 }
