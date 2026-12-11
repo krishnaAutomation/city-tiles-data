@@ -1,9 +1,9 @@
 {
  "id": "jpr",
  "name": "Jaipur",
- "version": "202612091801",
+ "version": "202612111459",
  "tiles": 1420,
- "mb": 76.3,
+ "mb": 76.5,
  "attribution": "© OpenStreetMap contributors (ODbL)",
  "files": [
   {
@@ -199,8 +199,8 @@
    "name": "voice.json.gz",
    "kind": "voice",
    "key": "voice",
-   "size": 131680,
-   "h": "eca7c41dd34b"
+   "size": 132185,
+   "h": "4f5c0efc8753"
   },
   {
    "name": "voice_000.json.gz",
@@ -502,6 +502,13 @@
    "key": "voices",
    "size": 1416578,
    "h": "7669a9c7cc35"
+  },
+  {
+   "name": "voice_043.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 216271,
+   "h": "d61c4110a410"
   }
  ]
 }
