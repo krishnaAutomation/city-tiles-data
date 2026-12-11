@@ -26,5 +26,8 @@
     "earnMult": 3,
     "jobMin": 50000,
     "jobPerKm": 5000
+  },
+  "look": {
+    "jbp": "new"
   }
 }
