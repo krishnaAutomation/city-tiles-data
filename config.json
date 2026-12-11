@@ -14,14 +14,17 @@
   },
   "rewards": {
     "startCash": 2500000,
-    "cashReward": 100000,
+    "cashReward": 500000,
     "cashOn": true,
     "missileReward": 100,
     "missileOn": true,
     "adMissiles": 20,
-    "adCash": 200000,
+    "adCash": 500000,
     "adCashMax": 0,
     "adCashGap": 30,
-    "notify": true
+    "notify": true,
+    "earnMult": 3,
+    "jobMin": 50000,
+    "jobPerKm": 5000
   }
 }
