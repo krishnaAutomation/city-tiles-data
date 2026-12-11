@@ -1,9 +1,9 @@
 {
  "id": "knp",
  "name": "Kanpur",
- "version": "202612111458",
+ "version": "202612111524",
  "tiles": 1264,
- "mb": 62.9,
+ "mb": 69.1,
  "attribution": "© OpenStreetMap contributors (ODbL)",
  "files": [
   {
@@ -108,8 +108,8 @@
    "name": "voice.json.gz",
    "kind": "voice",
    "key": "voice",
-   "size": 140883,
-   "h": "f9d1e3a267f7"
+   "size": 155566,
+   "h": "53b780ae1e55"
   },
   {
    "name": "voice_000.json.gz",
@@ -488,6 +488,41 @@
    "key": "voices",
    "size": 182080,
    "h": "eb54cb1e3203"
+  },
+  {
+   "name": "voice_054.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1421965,
+   "h": "1d0b5f2715b5"
+  },
+  {
+   "name": "voice_055.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1427783,
+   "h": "0ecf53ba3c89"
+  },
+  {
+   "name": "voice_056.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1419732,
+   "h": "01603dba495b"
+  },
+  {
+   "name": "voice_057.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 1418919,
+   "h": "87706da13bae"
+  },
+  {
+   "name": "voice_058.json.gz",
+   "kind": "clips",
+   "key": "voices",
+   "size": 483904,
+   "h": "86e8b6ee6c63"
   }
  ]
 }
