@@ -1,9 +1,9 @@
 {
  "id": "blr",
  "name": "Bengaluru",
- "version": "202612111508",
+ "version": "202612112322",
  "tiles": 3282,
- "mb": 92.0,
+ "mb": 94.2,
  "attribution": "© OpenStreetMap contributors (ODbL)",
  "files": [
   {
@@ -246,17 +246,17 @@
   },
   {
    "name": "vlines.json.gz",
-   "size": 96916,
+   "size": 99526,
    "kind": "data",
    "key": "vlines",
-   "h": "650f6cf3e9f3"
+   "h": "c124bc7b70d0"
   },
   {
    "name": "vvoices.json.gz",
-   "size": 94998,
+   "size": 97533,
    "kind": "data",
    "key": "vvoices",
-   "h": "a494fa84c995"
+   "h": "a0e2ca53890d"
   },
   {
    "name": "geo.json.gz",
@@ -789,6 +789,20 @@
    "kind": "clips",
    "key": "voice",
    "h": "3562827b70ff"
+  },
+  {
+   "name": "voice_137.json.gz",
+   "size": 1345594,
+   "kind": "clips",
+   "key": "voice",
+   "h": "ec9c69dda2e4"
+  },
+  {
+   "name": "voice_138.json.gz",
+   "size": 861048,
+   "kind": "clips",
+   "key": "voice",
+   "h": "4fd6d3f73514"
   }
  ]
 }
