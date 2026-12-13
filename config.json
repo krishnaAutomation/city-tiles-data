@@ -1,13 +1,13 @@
 {
   "v": 1,
   "show": {
-    "blr": true,
-    "jbp": true,
-    "knp": true,
-    "prg": true,
-    "ind": true,
-    "bpl": true,
-    "ptn": true,
+    "blr": false,
+    "jbp": false,
+    "knp": false,
+    "prg": false,
+    "ind": false,
+    "bpl": false,
+    "ptn": false,
     "leh": false,
     "mumbai": false,
     "ooty": false
